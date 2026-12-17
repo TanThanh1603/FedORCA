@@ -1,0 +1,7 @@
+# Datasets, AdaIN weights, image caches and run outputs stay local
+data/
+out/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
